@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ester Straatmann — Tarot e Autoconhecimento</title>
+<meta name="description" content="Leituras de tarot, baralho cigano, runas e mapa astral. Agendamento pelo WhatsApp.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Karla:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<div class="pagina">
+  <!-- O fundo (fumaças, lua, estrelas, cartas) é criado por js/cenario.js -->
+
+  <header class="topo">
+    <div class="topo-interno">
+      <a class="marca" href="#topo">
+        <span>✦</span>
+        <span>Ester Straatmann</span>
+      </a>
+      <nav class="menu">
+        <a href="#topo">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#produtos">E-books</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="conteudo" id="topo">
+
+    <!-- Abertura ------------------------------------------------------- -->
+    <section class="hero">
+      <div class="hero-selo">
+        <i></i>
+        <span data-texto="heroSelo"></span>
+        <i></i>
+      </div>
+      <h1 class="hero-titulo" data-texto="heroTitulo"></h1>
+      <p class="hero-sub" data-texto="heroSub"></p>
+      <div class="hero-botoes">
+        <a class="btn btn--ouro" data-wa-geral href="#" target="_blank" rel="noopener" data-texto="heroBtn1"></a>
+        <a class="btn" href="#servicos" data-texto="heroBtn2"></a>
+      </div>
+      <div class="hero-naipes">
+        <span>♠</span>
+        <span style="color: rgba(228,160,190,.55);">♥</span>
+        <span>♦</span>
+        <span style="color: rgba(122,140,43,.7);">♣</span>
+      </div>
+    </section>
+
+    <!-- Sobre ---------------------------------------------------------- -->
+    <section class="secao sobre" id="sobre">
+      <div class="sobre-bloco">
+        <div class="secao-rotulo" data-texto="sobreRotulo"></div>
+        <h2 class="secao-titulo" data-texto="sobreTitulo"></h2>
+        <p class="sobre-texto" data-texto="sobreTexto"></p>
+        <div class="numeros">
+          <div class="numero">
+            <b data-texto="stat1n"></b>
+            <span data-texto="stat1t"></span>
+          </div>
+          <div class="numero">
+            <b data-total-servicos></b>
+            <span data-texto="stat2t"></span>
+          </div>
+          <div class="numero">
+            <b data-texto="stat3n"></b>
+            <span data-texto="stat3t"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Serviços ------------------------------------------------------- -->
+    <section class="secao" id="servicos">
+      <div class="secao-cabeca">
+        <div class="secao-rotulo" data-texto="servicosRotulo"></div>
+        <h2 class="secao-titulo" data-texto="servicosTitulo"></h2>
+        <p class="secao-texto" data-texto="servicosTexto"></p>
+      </div>
+      <div class="grade-servicos" data-lista-servicos></div>
+    </section>
+
+    <!-- E-books -------------------------------------------------------- -->
+    <section class="secao" id="produtos">
+      <div class="secao-cabeca">
+        <div class="secao-rotulo" data-texto="produtosRotulo"></div>
+        <h2 class="secao-titulo" data-texto="produtosTitulo"></h2>
+        <p class="secao-texto" data-texto="produtosTexto"></p>
+      </div>
+      <div class="grade-produtos" data-lista-produtos></div>
+    </section>
+
+    <!-- Contato -------------------------------------------------------- -->
+    <section class="contato" id="contato">
+      <div class="contato-caixa">
+        <div class="secao-rotulo" data-texto="contatoRotulo"></div>
+        <h2 data-texto="contatoTitulo"></h2>
+        <p data-texto="contatoTexto"></p>
+        <a class="btn btn--ouro" data-wa-geral href="#" target="_blank" rel="noopener" data-texto="contatoBtn"></a>
+        <div class="contato-telefone" data-texto="telefone"></div>
+        <div class="redes">
+          <a href="https://www.instagram.com/_rosa_arcana" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.tiktok.com/@rosa.arcana4" target="_blank" rel="noopener">TikTok</a>
+          <!-- <a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a> -->
+        </div>
+      </div>
+    </section>
+
+    <footer class="rodape">
+      <div data-texto="rodapeCopy"></div>
+      <div class="rodape-direita">
+        <span data-texto="rodapeAviso"></span>
+        <a class="rodape-painel" href="admin.html">Painel</a>
+      </div>
+    </footer>
+
+  </main>
+
+  <a class="flutuante" data-wa-geral href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">✆</a>
+</div>
+
+<script src="js/dados.js"></script>
+<script src="js/cenario.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

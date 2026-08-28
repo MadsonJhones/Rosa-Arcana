@@ -1,0 +1,8 @@
+Coloque aqui as imagens de capa dos e-books.
+
+No painel administrativo, no campo "Capa (endereço da imagem)" de cada e-book,
+escreva o caminho do arquivo. Exemplo:
+
+    capas/guia-autoconhecimento.jpg
+
+Recomendação: proporção retrato, largura em torno de 600 px, JPG ou WebP.

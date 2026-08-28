@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel · Ester Straatmann</title>
+<meta name="robots" content="noindex">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Karla:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+<!-- ===================== Tela de acesso ============================== -->
+<div class="admin-fundo" id="tela-login">
+  <div class="login">
+    <!-- fundo criado por js/cenario.js -->
+    <div class="login-lua" aria-hidden="true"></div>
+
+    <div class="login-cartao">
+      <div class="login-sub">✦ Acesso restrito ✦</div>
+      <h1>Ester Straatmann</h1>
+      <div class="login-sub">Painel administrativo</div>
+
+      <div class="login-form">
+        <input class="campo" type="password" id="senha" placeholder="Senha de acesso" autocomplete="current-password">
+        <div class="login-erro oculto" id="erro-senha">Senha incorreta.</div>
+        <button class="btn btn--ouro" id="botao-entrar">Entrar</button>
+      </div>
+
+      <button class="login-link" id="botao-esqueci">Dica de senha</button>
+
+      <div class="recuperacao oculto" id="caixa-recuperacao">
+        <div class="bloco-rotulo">Dica de senha</div>
+        <span class="aviso" id="aviso-recuperacao"></span>
+      </div>
+
+      <a class="login-voltar" href="index.html">Voltar ao site</a>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== Painel ====================================== -->
+<div class="painel oculto" id="tela-painel">
+  <!-- fundo criado por js/cenario.js -->
+
+  <div class="painel-interno">
+
+    <div class="painel-cabeca">
+      <div style="display: grid; gap: 6px;">
+        <div class="painel-marca">Ester Straatmann</div>
+        <h2>Serviços e produtos</h2>
+      </div>
+      <div style="display: flex; align-items: center; gap: 16px;">
+        <span class="painel-status" id="status"></span>
+        <a class="login-voltar" href="index.html">Voltar ao site</a>
+      </div>
+    </div>
+
+    <div class="abas">
+      <button class="aba ativa" data-aba="textos">Textos</button>
+      <button class="aba" data-aba="servicos">Serviços <small id="conta-servicos"></small></button>
+      <button class="aba" data-aba="produtos">Produtos <small id="conta-produtos"></small></button>
+    </div>
+
+    <!-- Aba: textos do site -->
+    <div class="bloco" id="painel-textos">
+      <div class="bloco-rotulo">Textos do site</div>
+      <div id="grupos-texto"></div>
+    </div>
+
+    <!-- Aba: serviços -->
+    <div class="bloco oculto" id="painel-servicos">
+      <div class="bloco-rotulo">Serviços</div>
+      <div id="lista-servicos"></div>
+      <div><button class="btn btn--pequeno" data-adicionar="servicos">+ Adicionar serviço</button></div>
+    </div>
+
+    <!-- Aba: produtos -->
+    <div class="bloco oculto" id="painel-produtos">
+      <div class="bloco-rotulo">Produtos</div>
+      <div id="lista-produtos"></div>
+      <div><button class="btn btn--pequeno" data-adicionar="produtos">+ Adicionar produto</button></div>
+    </div>
+
+    <div class="acoes">
+      <button class="btn btn--ouro btn--pequeno" id="botao-salvar">Salvar alterações</button>
+      <button class="btn btn--pequeno" id="botao-descartar">Descartar</button>
+      <a class="btn btn--pequeno" href="index.html">Ver no site</a>
+      <button class="btn btn--pequeno btn--perigo" id="botao-restaurar">Restaurar padrão</button>
+      <span class="dica-campo">Salvar publica as alterações no site neste navegador.</span>
+    </div>
+
+    <div class="backup">
+      <div class="bloco-rotulo">Backup e outro dispositivo</div>
+      <p>Baixe um arquivo com todo o conteúdo e carregue-o em outro celular ou computador para repetir as mesmas edições lá.</p>
+      <div class="backup-botoes">
+        <button class="btn btn--pequeno" id="botao-exportar">Baixar backup</button>
+        <label class="btn btn--pequeno">
+          Carregar backup
+          <input type="file" accept="application/json,.json" id="arquivo-backup">
+        </label>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="barra-pendente oculto" id="barra-pendente">
+    <span>Você tem alterações não salvas.</span>
+    <button class="btn btn--ouro btn--pequeno" data-salvar>Salvar alterações</button>
+    <button class="btn btn--pequeno" data-descartar>Descartar</button>
+  </div>
+</div>
+
+<script src="js/dados.js"></script>
+<script src="js/cenario.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
